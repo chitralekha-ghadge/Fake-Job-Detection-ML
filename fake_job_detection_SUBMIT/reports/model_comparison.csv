@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Logistic Regression,97.32,66.81,88.44,76.12,98.89
+Naive Bayes,91.53,35.09,88.44,50.25,97.27
+Decision Tree,93.4,40.0,72.83,51.64,80.46
+Random Forest,98.55,96.18,72.83,82.89,98.58
+Linear SVM,98.77,86.86,87.86,87.36,98.64
